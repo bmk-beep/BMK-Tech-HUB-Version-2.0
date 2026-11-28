@@ -1,0 +1,1521 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a1f44">
+
+<title>BMK TECH HUB | Engineering & Technology Solutions</title>
+
+<meta name="description" content="BMK Tech Hub provides professional CCTV installation, electrical wiring, solar systems, networking, smart home automation and electronics services in Kenya.">
+<meta name="keywords" content="CCTV installation Kenya, electrical wiring, solar installation, WiFi networking, smart home automation">
+<meta name="author" content="BMK TECH HUB">
+
+<style>
+:root {
+  --navy: #0a1f44;
+  --blue: #12366c;
+  --yellow: #ffc928;
+  --light: #f4f6fa;
+  --white: #ffffff;
+  --dark: #172337;
+  --muted: #687386;
+  --border: #e4e8ef;
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+  background: var(--white);
+  line-height: 1.65;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1180px;
+  margin: auto;
+}
+
+.topbar {
+  background: var(--navy);
+  color: white;
+  padding: 9px 0;
+  font-size: 13px;
+}
+
+.topbar-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.topbar a:hover {
+  color: var(--yellow);
+}
+
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,.07);
+}
+
+.navbar {
+  min-height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--navy);
+  font-size: 23px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.logo span {
+  color: #d99c00;
+}
+
+.logo small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  list-style: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #c28c00;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 21px;
+  background: var(--yellow);
+  color: var(--navy);
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.btn:hover {
+  background: #edb400;
+  transform: translateY(-2px);
+}
+
+.btn-blue {
+  background: var(--navy);
+  color: white;
+}
+
+.btn-blue:hover {
+  background: var(--blue);
+}
+
+.menu-toggle {
+  display: none;
+  border: none;
+  background: none;
+  color: var(--navy);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  background:
+    linear-gradient(90deg, rgba(5,22,49,.96), rgba(5,22,49,.78)),
+    url("images/hero-project.jpg") center/cover no-repeat;
+  color: white;
+  padding: 105px 0;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.hero-tag {
+  color: var(--yellow);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 57px);
+  line-height: 1.16;
+  margin: 18px 0;
+}
+
+.hero h1 span {
+  color: var(--yellow);
+}
+
+.hero p {
+  max-width: 620px;
+  color: #e1e7f0;
+  margin-bottom: 25px;
+  font-size: 17px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  color: white;
+  padding: 11px 21px;
+  border-radius: 5px;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--navy);
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  background: var(--yellow);
+  padding: 18px 0;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  scroll-margin-top: 85px;
+}
+
+.section {
+  padding: 75px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 40px;
+}
+
+.section-heading span {
+  color: #bd8700;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  color: var(--navy);
+  font-size: clamp(26px, 4vw, 36px);
+  margin: 8px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+/* SERVICES */
+
+.services {
+  background: var(--light);
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: white;
+  padding: 27px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: .25s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--yellow);
+  box-shadow: 0 10px 25px rgba(0,0,0,.07);
+}
+
+.service-icon {
+  width: 48px;
+  height: 48px;
+  background: #fff4cf;
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  font-size: 23px;
+  margin-bottom: 16px;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  font-size: 18px;
+  margin-bottom: 9px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.about-visual {
+  min-height: 340px;
+  background: var(--navy);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+  color: white;
+  text-align: center;
+  border-bottom: 8px solid var(--yellow);
+}
+
+.about-visual strong {
+  font-size: 30px;
+  display: block;
+  color: var(--yellow);
+}
+
+.about-copy h2 {
+  color: var(--navy);
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.about-copy p {
+  color: var(--muted);
+  margin: 15px 0;
+}
+
+.about-list {
+  list-style: none;
+  margin: 18px 0 25px;
+}
+
+.about-list li {
+  margin: 9px 0;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.about-list li::before {
+  content: "✓";
+  color: #bd8700;
+  font-weight: 900;
+  margin-right: 10px;
+}
+
+/* PROJECTS */
+
+.projects {
+  background: var(--light);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.project-photo {
+  height: 210px;
+  background: #dce2eb;
+  display: grid;
+  place-items: center;
+  color: #4d5a70;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px;
+}
+
+.project-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-info {
+  padding: 20px;
+}
+
+.project-info h3 {
+  color: var(--navy);
+  font-size: 17px;
+}
+
+.project-info p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+  background: var(--navy);
+  color: white;
+  padding: 55px 0;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.cta p {
+  color: #d6deeb;
+  margin-bottom: 20px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 35px;
+}
+
+.contact-details {
+  background: var(--navy);
+  color: white;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.contact-details h3 {
+  color: var(--yellow);
+  margin-bottom: 20px;
+}
+
+.contact-item {
+  margin: 19px 0;
+  font-size: 14px;
+}
+
+.contact-item strong {
+  display: block;
+  color: var(--yellow);
+}
+
+.contact-form {
+  border: 1px solid var(--border);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.contact-form h3 {
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9dee7;
+  border-radius: 6px;
+  outline: none;
+  background: white;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--navy);
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+}
+
+.form-note {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #06152f;
+  color: white;
+  padding: 35px 0 15px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 35px;
+  padding-bottom: 25px;
+}
+
+footer h3 {
+  color: var(--yellow);
+  margin-bottom: 12px;
+}
+
+footer p, footer a {
+  color: #c5cede;
+  font-size: 13px;
+}
+
+footer a:hover {
+  color: var(--yellow);
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin: 8px 0;
+}
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid #293951;
+  padding-top: 15px;
+  font-size: 12px;
+  color: #aab5c7;
+}
+
+/* WHATSAPP & CHAT */
+
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: #20b85a;
+  color: white;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  z-index: 200;
+  box-shadow: 0 4px 15px rgba(0,0,0,.2);
+}
+
+.chat-launcher {
+  position: fixed;
+  right: 22px;
+  bottom: 90px;
+  background: var(--yellow);
+  color: var(--navy);
+  border: none;
+  border-radius: 30px;
+  padding: 13px 19px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 200;
+  box-shadow: 0 4px 15px rgba(0,0,0,.15);
+}
+
+.chat-box {
+  position: fixed;
+  bottom: 155px;
+  right: 22px;
+  width: min(350px, calc(100vw - 30px));
+  height: 440px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 35px rgba(0,0,0,.2);
+  z-index: 300;
+  display: none;
+  overflow: hidden;
+  flex-direction: column;
+}
+
+.chat-box.open {
+  display: flex;
+}
+
+.chat-header {
+  background: var(--navy);
+  color: white;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-header small {
+  display: block;
+  color: var(--yellow);
+}
+
+.chat-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 14px;
+  overflow-y: auto;
+  background: #f5f7fa;
+}
+
+.message {
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 9px;
+  max-width: 90%;
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+
+.bot-message {
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.user-message {
+  background: #e4edff;
+  margin-left: auto;
+}
+
+.chat-options {
+  padding: 9px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chat-options button {
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: white;
+  padding: 6px 10px;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.chat-options button:hover {
+  background: #fff4cf;
+}
+
+.chat-input {
+  display: flex;
+  border-top: 1px solid var(--border);
+}
+
+.chat-input input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: none;
+  outline: none;
+}
+
+.chat-input button {
+  border: none;
+  background: var(--yellow);
+  color: var(--navy);
+  padding: 0 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ADMIN FOUNDATION */
+
+.admin-panel {
+  display: none;
+  padding: 30px;
+  background: var(--light);
+}
+
+.admin-panel.visible {
+  display: block;
+}
+
+.admin-panel h2 {
+  color: var(--navy);
+  margin-bottom: 15px;
+}
+
+.admin-entry {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 15px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-entry button {
+  margin-top: 10px;
+}
+
+/* MOBILE */
+
+@media(max-width: 850px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 5%;
+    box-shadow: 0 5px 10px rgba(0,0,0,.1);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 12px;
+  }
+
+  .nav-contact {
+    display: none;
+  }
+
+  .service-grid, .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid, .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 560px) {
+  .topbar-content {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero {
+    padding: 75px 0;
+    min-height: 420px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-grid, .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 55px 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-visual {
+    min-height: 230px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP CONTACT BAR -->
+<div class="topbar">
+  <div class="container topbar-content">
+    <span>Engineering & Technology Solutions Across Kenya</span>
+    <span>
+      <a href="tel:0741192394">Call: 0741192394</a>
+      &nbsp; | &nbsp;
+      <a href="mailto:harrisonkisia100@gmail.com">Email Us</a>
+    </span>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<header>
+  <div class="container navbar">
+
+    <a href="#" class="logo">
+      BMK <span>TECH HUB</span>
+      <small>ENGINEERING SOLUTIONS</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="btn nav-contact">Request a Quote</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <span class="hero-tag">Professional Engineering Services</span>
+
+      <h1>
+        Reliable Technology.<br>
+        <span>Practical Engineering.</span>
+      </h1>
+
+      <p>
+        From electrical installations and CCTV security to networking
+        and smart home automation, BMK Tech Hub delivers practical
+        solutions for homes and businesses.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn">Request a Service</a>
+        <a href="https://wa.me/254741192394"
+           class="btn-outline" target="_blank" rel="noopener">
+          Talk to Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="container trust-grid">
+    <div>✓ Professional Installation</div>
+    <div>✓ Reliable Solutions</div>
+    <div>✓ Technical Support</div>
+    <div>✓ Customer Focused</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>What We Do</span>
+      <h2>Our Engineering Services</h2>
+      <p>
+        Practical electrical, security and technology services
+        designed around your requirements.
+      </p>
+    </div>
+
+    <div class="service-grid">
+
+      <article class="service-card">
+        <div class="service-icon">☀</div>
+        <h3>Solar Systems</h3>
+        <p>Solar panel installation, system configuration,
+        maintenance and power solutions.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>Electrical Installation</h3>
+        <p>Domestic and commercial wiring, lighting,
+        electrical fittings and maintenance.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">◉</div>
+        <h3>CCTV & Security</h3>
+        <p>IP cameras, DVR systems, NVR systems,
+        remote monitoring and security installations.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">⌘</div>
+        <h3>Networking & Wi-Fi</h3>
+        <p>Wi-Fi extension, router configuration,
+        network cabling and connectivity solutions.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">⌂</div>
+        <h3>Smart Home Automation</h3>
+        <p>Smart locks, automated curtains, lighting
+        control and intelligent home systems.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="service-icon">⚙</div>
+        <h3>Electronics & Maintenance</h3>
+        <p>Electronics diagnostics, troubleshooting,
+        equipment servicing and preventive maintenance.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container about-grid">
+
+    <div class="about-visual">
+      <div>
+        <strong>BMK TECH HUB</strong>
+        <p>Engineering • Security • Connectivity • Automation</p>
+      </div>
+    </div>
+
+    <div class="about-copy">
+      <span class="hero-tag">About Our Company</span>
+      <h2>Engineering Solutions You Can Depend On</h2>
+
+      <p>
+        BMK Tech Hub is a Kenya-based engineering and technology
+        service provider focused on delivering reliable electrical,
+        electronics, security and networking solutions.
+      </p>
+
+      <p>
+        Our approach combines practical technical knowledge,
+        professional installation and customer-focused service
+        to solve everyday technology challenges.
+      </p>
+
+      <ul class="about-list">
+        <li>Electrical and electronic installations</li>
+        <li>Security and surveillance systems</li>
+        <li>Networking and connectivity solutions</li>
+        <li>Smart home and automation technology</li>
+      </ul>
+
+      <a href="#contact" class="btn btn-blue">Work With Us</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects" id="projects">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Our Work</span>
+      <h2>Selected Projects</h2>
+      <p>
+        A showcase of our installations and technical work.
+        Replace these placeholders with photographs of actual projects.
+      </p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-photo">
+          <img src="images/cctv-project.jpg"
+               alt="BMK CCTV installation project"
+               onerror="this.style.display='none';this.parentElement.textContent='Add actual CCTV installation photo';">
+        </div>
+        <div class="project-info">
+          <h3>CCTV Installation</h3>
+          <p>Security cameras and surveillance systems.</p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-photo">
+          <img src="images/network-project.jpg"
+               alt="BMK networking project"
+               onerror="this.style.display='none';this.parentElement.textContent='Add actual networking project photo';">
+        </div>
+        <div class="project-info">
+          <h3>Network Installation</h3>
+          <p>Structured cabling and Wi-Fi connectivity.</p>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-photo">
+          <img src="images/smart-home-project.jpg"
+               alt="BMK smart home installation"
+               onerror="this.style.display='none';this.parentElement.textContent='Add actual smart home project photo';">
+        </div>
+        <div class="project-info">
+          <h3>Smart Home Automation</h3>
+          <p>Smart locks, lighting and automation systems.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+  <div class="container">
+    <h2>Have an Engineering Project?</h2>
+    <p>Let's discuss your requirements and find the right solution.</p>
+    <a href="#contact" class="btn">Get a Quotation</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+
+    <div class="section-heading">
+      <span>Get In Touch</span>
+      <h2>Let's Work Together</h2>
+      <p>
+        Send us your enquiry. Our team will get back to you.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-details">
+        <h3>Contact BMK Tech Hub</h3>
+
+        <div class="contact-item">
+          <strong>Phone / WhatsApp</strong>
+          <a href="tel:0741192394">0741192394</a>
+        </div>
+
+        <div class="contact-item">
+          <strong>Email</strong>
+          <a href="mailto:harrisonkisia100@gmail.com">
+            harrisonkisia100@gmail.com
+          </a>
+        </div>
+
+        <div class="contact-item">
+          <strong>Service Area</strong>
+          Kenya
+        </div>
+
+        <div class="contact-item">
+          <strong>Business</strong>
+          BMK Tech Hub
+        </div>
+
+        <a class="btn"
+           href="https://wa.me/254741192394"
+           target="_blank" rel="noopener">
+          Message Us on WhatsApp
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <h3>Send an Enquiry</h3>
+
+        <div class="form-group">
+          <label for="clientName">Full Name</label>
+          <input type="text" id="clientName" required
+                 placeholder="Enter your name">
+        </div>
+
+        <div class="form-group">
+          <label for="clientPhone">Phone Number</label>
+          <input type="tel" id="clientPhone" required
+                 placeholder="Enter your phone number">
+        </div>
+
+        <div class="form-group">
+          <label for="clientService">Service Required</label>
+          <select id="clientService" required>
+            <option value="">Select a service</option>
+            <option>CCTV Installation</option>
+            <option>Electrical Installation</option>
+            <option>Solar Systems</option>
+            <option>Wi-Fi & Networking</option>
+            <option>Smart Home Automation</option>
+            <option>Electronics Repair</option>
+            <option>Maintenance</option>
+            <option>Other Enquiry</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="clientMessage">Tell Us More</label>
+          <textarea id="clientMessage" required
+                    placeholder="Describe your project or enquiry"></textarea>
+        </div>
+
+        <button type="submit" class="btn">Submit Enquiry</button>
+
+        <p class="form-note">
+          Submitting opens WhatsApp with your enquiry ready to send.
+          Your enquiry is also saved locally in this browser prototype.
+        </p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- LOCAL ADMIN DASHBOARD FOUNDATION -->
+<section class="admin-panel" id="adminPanel">
+  <div class="container">
+    <h2>BMK Enquiry Dashboard</h2>
+    <p>Enquiries saved in this browser on this device:</p>
+    <div id="adminEntries"></div>
+    <button class="btn btn-blue" onclick="clearEnquiries()">
+      Clear Local Enquiries
+    </button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <h3>BMK TECH HUB</h3>
+        <p>
+          Electrical, electronics, security and networking
+          solutions across Kenya.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>0741192394</p>
+        <p>harrisonkisia100@gmail.com</p>
+        <p>Kenya</p>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> BMK TECH HUB. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+
+<!-- CHAT WIDGET -->
+<button class="chat-launcher" id="chatLauncher">
+  💬 Ask BMK
+</button>
+
+<div class="chat-box" id="chatBox">
+
+  <div class="chat-header">
+    <div>
+      <strong>BMK Client Assistant</strong>
+      <small>Automated enquiry assistant</small>
+    </div>
+    <button class="chat-close" id="chatClose">×</button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages">
+    <div class="message bot-message">
+      Hello! Welcome to BMK Tech Hub.
+
+      How can we assist you today?
+    </div>
+  </div>
+
+  <div class="chat-options">
+    <button data-question="services">Our Services</button>
+    <button data-question="location">Service Area</button>
+    <button data-question="quotation">Get a Quote</button>
+    <button data-question="human">Talk to a Person</button>
+  </div>
+
+  <form class="chat-input" id="chatForm">
+    <input id="chatInput" placeholder="Type your question..." required>
+    <button type="submit">Send</button>
+  </form>
+
+</div>
+
+<a href="https://wa.me/254741192394"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with BMK on WhatsApp">
+  ☎
+</a>
+
+<script>
+/* BASIC SITE FUNCTIONALITY */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("show");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("show");
+  });
+});
+
+/* ENQUIRY STORAGE AND WHATSAPP */
+
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const enquiry = {
+    id: Date.now(),
+    name: document.getElementById("clientName").value.trim(),
+    phone: document.getElementById("clientPhone").value.trim(),
+    service: document.getElementById("clientService").value,
+    message: document.getElementById("clientMessage").value.trim(),
+    date: new Date().toLocaleString(),
+    status: "New"
+  };
+
+  if (!enquiry.name || !enquiry.phone ||
+      !enquiry.service || !enquiry.message) {
+    alert("Please complete all fields.");
+    return;
+  }
+
+  const enquiries = JSON.parse(
+    localStorage.getItem("bmkEnquiries") || "[]"
+  );
+
+  enquiries.push(enquiry);
+
+  localStorage.setItem(
+    "bmkEnquiries",
+    JSON.stringify(enquiries)
+  );
+
+  const whatsappMessage =
+    `Hello BMK Tech Hub,\n\n` +
+    `New Website Enquiry\n\n` +
+    `Name: ${enquiry.name}\n` +
+    `Phone: ${enquiry.phone}\n` +
+    `Service: ${enquiry.service}\n` +
+    `Details: ${enquiry.message}`;
+
+  alert("Your enquiry is ready. WhatsApp will open so you can send it to BMK.");
+
+  const whatsappURL =
+    "https://wa.me/254741192394?text=" +
+    encodeURIComponent(whatsappMessage);
+
+  window.open(whatsappURL, "_blank");
+
+  contactForm.reset();
+});
+
+/* AUTOMATED CLIENT ASSISTANT */
+
+const chatLauncher = document.getElementById("chatLauncher");
+const chatBox = document.getElementById("chatBox");
+const chatClose = document.getElementById("chatClose");
+const chatMessages = document.getElementById("chatMessages");
+const chatForm = document.getElementById("chatForm");
+const chatInput = document.getElementById("chatInput");
+
+chatLauncher.addEventListener("click", () => {
+  chatBox.classList.toggle("open");
+});
+
+chatClose.addEventListener("click", () => {
+  chatBox.classList.remove("open");
+});
+
+function addMessage(message, sender) {
+  const div = document.createElement("div");
+
+  div.className = "message " +
+    (sender === "user" ? "user-message" : "bot-message");
+
+  div.textContent = message;
+
+  chatMessages.appendChild(div);
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+}
+
+function getAutomatedReply(question) {
+  const q = question.toLowerCase();
+
+  if (q.includes("service") || q.includes("offer")) {
+    return "BMK Tech Hub offers CCTV installation, electrical wiring, solar systems, Wi-Fi networking, smart home automation and electronics services.";
+  }
+
+  if (q.includes("location") || q.includes("where") ||
+      q.includes("area")) {
+    return "We serve clients across Kenya. Contact our team to confirm availability in your area.";
+  }
+
+  if (q.includes("price") || q.includes("cost") ||
+      q.includes("quotation") || q.includes("quote")) {
+    return "Pricing depends on the service, equipment and project requirements. Please share your requirements on WhatsApp for a quotation.";
+  }
+
+  if (q.includes("cctv") || q.includes("camera")) {
+    return "We provide CCTV camera supply, installation, configuration and remote monitoring solutions. Contact us for a quotation.";
+  }
+
+  if (q.includes("wifi") || q.includes("network")) {
+    return "We offer Wi-Fi extension, router configuration, structured cabling and networking solutions.";
+  }
+
+  if (q.includes("smart") || q.includes("automation") ||
+      q.includes("lock")) {
+    return "We work with smart locks, automated curtains, lighting control and smart home systems.";
+  }
+
+  if (q.includes("solar")) {
+    return "We provide solar system installation and maintenance. Share your power requirements with our team.";
+  }
+
+  if (q.includes("electrical") || q.includes("wiring")) {
+    return "We provide domestic and commercial electrical installation and maintenance services.";
+  }
+
+  if (q.includes("person") || q.includes("human") ||
+      q.includes("agent") || q.includes("talk")) {
+    return "Certainly! You can speak directly to our team on WhatsApp using the link below.";
+  }
+
+  return "Thank you for contacting BMK Tech Hub. I don't have a confirmed answer for that question yet. Please contact our team directly on WhatsApp for personal assistance.";
+}
+
+function sendChatMessage(question) {
+  if (!question.trim()) return;
+
+  addMessage(question, "user");
+
+  const reply = getAutomatedReply(question);
+
+  setTimeout(() => {
+    addMessage(reply, "bot");
+
+    if (
+      reply.includes("WhatsApp") ||
+      reply.includes("don't have a confirmed answer")
+    ) {
+      const link = document.createElement("a");
+      link.href = "https://wa.me/254741192394";
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent = "Chat with BMK Tech Hub";
+      link.style.display = "block";
+      link.style.padding = "10px";
+      link.style.color = "#0a1f44";
+      link.style.fontWeight = "bold";
+      chatMessages.appendChild(link);
+    }
+  }, 400);
+}
+
+chatForm.addEventListener("submit", event => {
+  event.preventDefault();
+
+  sendChatMessage(chatInput.value);
+  chatInput.value = "";
+});
+
+document.querySelectorAll(".chat-options button").forEach(button => {
+  button.addEventListener("click", () => {
+    const questions = {
+      services: "What services do you offer?",
+      location: "Where do you operate?",
+      quotation: "How can I get a quotation?",
+      human: "I want to talk to a person."
+    };
+
+    sendChatMessage(questions[button.dataset.question]);
+  });
+});
+
+/* LOCAL ADMIN DASHBOARD
+   Open the website with ?admin=1 to view local enquiries.
+   This is a development preview, NOT a secure admin login.
+*/
+
+function renderAdmin() {
+  const panel = document.getElementById("adminPanel");
+  const entries = document.getElementById("adminEntries");
+
+  panel.classList.add("visible");
+
+  const enquiries = JSON.parse(
+    localStorage.getItem("bmkEnquiries") || "[]"
+  );
+
+  entries.replaceChildren();
+
+  if (enquiries.length === 0) {
+    entries.textContent = "No enquiries saved on this browser yet.";
+    return;
+  }
+
+  enquiries.slice().reverse().forEach(enquiry => {
+    const card = document.createElement("div");
+    card.className = "admin-entry";
+
+    const details = document.createElement("p");
+    details.textContent =
+      `${enquiry.name} | ${enquiry.phone} | ${enquiry.service}`;
+
+    const message = document.createElement("p");
+    message.textContent = enquiry.message;
+
+    const date = document.createElement("small");
+    date.textContent = enquiry.date;
+
+    const reply = document.createElement("button");
+    reply.className = "btn";
+    reply.textContent = "Reply on WhatsApp";
+
+    reply.addEventListener("click", () => {
+      const text = encodeURIComponent(
+        `Hello ${enquiry.name}, thank you for contacting BMK Tech Hub.`
+      );
+
+      window.open(
+        `https://wa.me/${enquiry.phone.replace(/\D/g, "")}?text=${text}`,
+        "_blank"
+      );
+    });
+
+    card.append(details, message, date, reply);
+    entries.appendChild(card);
+  });
+}
+
+function clearEnquiries() {
+  if (confirm("Clear all locally stored enquiries?")) {
+    localStorage.removeItem("bmkEnquiries");
+    renderAdmin();
+  }
+}
+
+if (new URLSearchParams(window.location.search).get("admin") === "1") {
+  renderAdmin();
+}
+</script>
+
+</body>
+</html>
